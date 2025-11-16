@@ -156,7 +156,7 @@
 
           <!-- Two Column Layout -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-            <!-- Body Number (for both review and report) -->
+            
             <div class="md:col-span-2">
               <label class="block text-xs font-semibold text-gray-900 mb-1">Tricycle Body Number</label>
               <input
@@ -449,7 +449,7 @@ const submitReport = async () => {
 
   // Validate form
   if (!reportForm.value.subject.trim()) {
-    showAlert('error', 'Please enter a title/summary')
+    showAlert('error', 'Please enter a title and summary')
     return
   }
 
